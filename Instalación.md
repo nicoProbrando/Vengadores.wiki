@@ -4,4 +4,4 @@
 2. Invitar cafe
 3. Dar las gracias
 
-Finalizar con `npm install'
+Finalizar con `npm install`
