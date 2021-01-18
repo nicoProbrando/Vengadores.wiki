@@ -1,3 +1,5 @@
 Así empezó todo
 
-Aquií para hacer la [Instalación](Instalación)
+Aquí para hacer la [Instalación](Instalación)
+
+volvar a [Home](Home)
